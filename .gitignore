@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.Python
+venv/
+env/
+.venv/
+
+# Environment variables (contains your DB password — never commit this)
+.env
+
+# Database
+*.db
+*.sqlite3
+
+# Data (keep sample data tracked, ignore generated output if large)
+data/output/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Streamlit
+.streamlit/secrets.toml
